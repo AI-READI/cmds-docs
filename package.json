@@ -45,7 +45,9 @@
       "last 5 safari version"
     ]
   },
+  "packageManager": "pnpm@12.29.0",
   "engines": {
-    "node": ">=22.0"
+    "node": ">=22.0",
+    "pnpm": "12.29.0"
   }
 }
