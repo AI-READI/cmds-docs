@@ -6,6 +6,8 @@ This website is built using [Docusaurus](https://docusaurus.io/), a modern stati
 
 ### Prerequisites/Dependencies
 
+This project uses Node.js 24.13.0 and pnpm 12.29.0, both pinned in `mise.toml`.
+
 You will need the following installed on your system:
 
 - [mise](https://mise.jdx.dev) - manages Node.js and pnpm versions (see `mise.toml`)
